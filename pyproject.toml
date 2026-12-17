@@ -1,0 +1,17 @@
+[project]
+name = "aws-cdk-static-website-deployment"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "aws-cdk-lib==2.279.0",
+    "click>=8.5.1",
+    "constructs>=10.0.0,<11.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.12.0",
+    "isort>=9.0.2",
+    "pre-commit>=4.7.0",
+    "pytest==6.2.5",
+]
