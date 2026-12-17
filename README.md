@@ -2,9 +2,13 @@
 Deploy a static website on AWS with CDK. 
 
 ## Requirements 
-The app requires a Route53 hosted zone for the `WEBSITE_DOMAIN`, this zone has to be created manually before the script execution.
+- [uv](https://docs.astral.sh/uv/) to manage the Python environment (Python 3.12, installed by uv if missing).
+- The [AWS CDK CLI](https://docs.aws.amazon.com/cdk/v2/guide/cli.html), recent enough to support the `aws-cdk-lib` version in `pyproject.toml` (e.g. `npm install -g aws-cdk@latest`).
+- A Route53 hosted zone for the `WEBSITE_DOMAIN`, this zone has to be created manually before the script execution.
 
 ## How to use 
+Install the dependencies with `uv sync`. `cdk.json` runs the app with `uv run`, so the CDK CLI uses this environment automatically.
+
 The CDK app relies on two environment variables 
 - `WEBSITE_PATH` is the path to the directory which contains the website assets 
 - `WEBSITE_DOMAIN` is the main root domain for your website 
